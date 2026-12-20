@@ -32,38 +32,38 @@ window.PROJECTS = [
       },
       {
         "type": "image",
-        "src": "assets/process/p1-first.webp",
         "role": "First object",
         "caption": "An asymmetric brushed-silver palette. It felt too close to products already on the market.",
-        "group": "process"
+        "group": "process",
+        "pending": true
       },
       {
         "type": "image",
-        "src": "assets/process/p2-orbit.webp",
         "role": "Orbit structure",
         "caption": "Shadow pans placed as planets on engraved orbit rings.",
-        "group": "process"
+        "group": "process",
+        "pending": true
       },
       {
         "type": "image",
-        "src": "assets/process/p3-pearl.webp",
         "role": "Pearl and frosted glass",
         "caption": "Pearl enamel and a frosted lid. Too little shadow colour, so the planet idea was pushed further.",
-        "group": "process"
+        "group": "process",
+        "pending": true
       },
       {
         "type": "image",
-        "src": "assets/process/p4-textures.webp",
         "role": "Planet textures",
         "caption": "Whole planets painted into the pans read as unsettling. The idea changed to one product, one planet.",
-        "group": "process"
+        "group": "process",
+        "pending": true
       },
       {
         "type": "image",
-        "src": "assets/process/p5-collection.webp",
         "role": "One product, one planet",
         "caption": "The collection sketch where each cosmetic became a single planet.",
-        "group": "process"
+        "group": "process",
+        "pending": true
       }
     ],
     "details": {
@@ -131,10 +131,10 @@ window.PROJECTS = [
       },
       {
         "type": "image",
-        "src": "assets/process/p5-collection.webp",
         "role": "One product, one planet",
         "caption": "The collection sketch where each cosmetic became a single planet.",
-        "group": "process"
+        "group": "process",
+        "pending": true
       }
     ],
     "details": {
@@ -202,10 +202,10 @@ window.PROJECTS = [
       },
       {
         "type": "image",
-        "src": "assets/process/p5-collection.webp",
         "role": "One product, one planet",
         "caption": "The collection sketch where each cosmetic became a single planet.",
-        "group": "process"
+        "group": "process",
+        "pending": true
       }
     ],
     "details": {
@@ -273,10 +273,10 @@ window.PROJECTS = [
       },
       {
         "type": "image",
-        "src": "assets/process/p5-collection.webp",
         "role": "One product, one planet",
         "caption": "The collection sketch where each cosmetic became a single planet.",
-        "group": "process"
+        "group": "process",
+        "pending": true
       }
     ],
     "details": {
@@ -344,10 +344,10 @@ window.PROJECTS = [
       },
       {
         "type": "image",
-        "src": "assets/process/p5-collection.webp",
         "role": "One product, one planet",
         "caption": "The collection sketch where each cosmetic became a single planet.",
-        "group": "process"
+        "group": "process",
+        "pending": true
       }
     ],
     "details": {

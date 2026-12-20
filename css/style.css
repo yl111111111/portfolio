@@ -384,3 +384,7 @@ html.subpage .about{margin-top:calc(var(--head) + 40px);border-top:0;min-height:
 .about-intro p{font-size:clamp(15px,1.15vw,17px);line-height:1.7}
 .about-contact .tools{display:flex;flex-wrap:wrap;gap:6px}
 .space-cap{transform:translate(-50%,0) rotate(var(--unrot,0deg)) rotateY(var(--unry,0deg)) rotateX(var(--unrx,0deg)) scale(var(--inv,1))}
+
+/* process images still to come: an empty frame with a note ("pending": true in projects.json) */
+.step-img.is-pending{background:rgba(255,255,255,.03);border:1px dashed rgba(255,255,255,.22)}
+.pending{font-size:13px;color:var(--muted);letter-spacing:.02em}

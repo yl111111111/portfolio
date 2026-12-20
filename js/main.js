@@ -347,7 +347,7 @@
     bPrev.onclick = () => openProject(prev.id); bNext.onclick = () => openProject(next.id); bClose.onclick = () => closeProject();
     ctr.append(bPrev, bNext, bClose); head.append(crumb, ttl, ctr);
     // stage: the main work in the middle
-    const media = Array.isArray(p.media) && p.media.length ? p.media.filter(m => m && (safe(m.src) || m.type === 'vimeo')) : [{ type: 'image', src: p.cover }];
+    const media = Array.isArray(p.media) && p.media.length ? p.media.filter(m => m && (safe(m.src) || m.type === 'vimeo' || m.pending)) : [{ type: 'image', src: p.cover }];
     const stage = el('div', 'pv-stage');
     let mainEl;
     if (kind === 'satellite') mainEl = renderObject(p, true);
@@ -383,7 +383,7 @@
     if (proc.length) {
       pr.append(el('p', 'eyebrow', 'Process'));
       const ol = el('ol');
-      proc.forEach((m, k) => { const li = el('li', 'step'); const f = el('div', 'step-img'); const sm = renderMedia(m, p.title, false); f.append(sm); if (sm.tagName === 'IMG') zoomable(sm, [m.role, m.caption].filter(Boolean).join(' — ')); const t = el('div', 'step-txt'); t.append(el('span', 'num', String(k + 1).padStart(2, '0')), el('b', '', m.role || ''), el('small', '', m.caption || '')); li.append(f, t); ol.append(li); });
+      proc.forEach((m, k) => { const li = el('li', 'step'); const f = el('div', 'step-img'); const sm = m.pending ? el('span', 'pending', '이미지 업로드 예정') : renderMedia(m, p.title, false); if (m.pending) f.classList.add('is-pending'); f.append(sm); if (sm.tagName === 'IMG') zoomable(sm, [m.role, m.caption].filter(Boolean).join(' — ')); const t = el('div', 'step-txt'); t.append(el('span', 'num', String(k + 1).padStart(2, '0')), el('b', '', m.role || ''), el('small', '', m.caption || '')); li.append(f, t); ol.append(li); });
       const last = el('li', 'step final'); const lf = el('div', 'step-img'); lf.append(renderObject(p, false)); const lt = el('div', 'step-txt'); lt.append(el('span', 'num', String(proc.length + 1).padStart(2, '0')), el('b', '', 'Final'), el('small', '', 'Relit for the INNER SPACE night scene.')); last.append(lf, lt); ol.append(last);
       pr.append(ol);
     }
