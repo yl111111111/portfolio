@@ -398,3 +398,5 @@ html.subpage .about{margin-top:calc(var(--head) + 40px);border-top:0;min-height:
   .pv-ctrl{margin-top:24px;gap:12px}
   .pv-stage{margin:40px 0}
 }
+/* phones: floating objects show only their name, so the first screen breathes */
+@media(max-width:760px){.space-item .space-cap span{display:none}}

@@ -247,7 +247,7 @@
       const G = FLOAT_TILT[f.k % FLOAT_TILT.length];
       let cx, cy, fw, fog = 0, z = 50, tilt = G[0];
       const q = use3 ? L.pts[f.k] : null;
-      if (q && q.size > 0) { cx = q.x; cy = q.y; fw = q.size; fog = q.fog; z = Math.round(60 - q.dist); }
+      if (q && q.size > 0) { cx = q.x; cy = q.y; fw = q.size; fog = q.fog; z = Math.round(60 - q.dist); if (mobile) { const edge = Math.max(fw / 2, 70) + 10; cx = clamp(cx, edge, VW - edge); } }
       else {
         const s = FALL[f.k % FALL.length], drift = reduce ? 0 : Math.sin(t * 6.283 / f.period + f.phase) * 8;
         cx = VW * s[0] / 100 + mx * (14 - f.k); cy = VH * s[1] / 100 + drift + my * (9 - f.k * .6); fw = VW * s[2] / 100; z = 20 - f.k;
