@@ -388,3 +388,13 @@ html.subpage .about{margin-top:calc(var(--head) + 40px);border-top:0;min-height:
 /* process images still to come: an empty frame with a note ("pending": true in projects.json) */
 .step-img.is-pending{background:rgba(255,255,255,.03);border:1px dashed rgba(255,255,255,.22)}
 .pending{font-size:13px;color:var(--muted);letter-spacing:.02em}
+
+/* project header: quieter first focus, more breathing room on phones */
+.pv-close.auto-focus:focus-visible{outline:none}
+@media(max-width:760px){
+  .pv-head{row-gap:0}
+  .pv-crumb{gap:8px 16px;line-height:1.7}
+  .pv-title{margin:18px 0 0}
+  .pv-ctrl{margin-top:24px;gap:12px}
+  .pv-stage{margin:40px 0}
+}

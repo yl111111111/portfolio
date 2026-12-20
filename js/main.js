@@ -404,7 +404,7 @@
     pv.append(wrap);
     const v0 = mainEl.querySelector('video'); if (v0 && !reduce) v0.play().catch(() => { });
     const headH = header.offsetHeight; scrollTo({ top: PAGE === 'project' ? 0 : pv.getBoundingClientRect().top + scrollY - headH, behavior: 'instant' });
-    requestAnimationFrame(() => { animateOpen(kind, mainEl, fromEl, [...sats.children, ...pr.querySelectorAll('.step')]); bClose.focus({ preventScroll: true }); });
+    requestAnimationFrame(() => { animateOpen(kind, mainEl, fromEl, [...sats.children, ...pr.querySelectorAll('.step')]); bClose.classList.add('auto-focus'); bClose.focus({ preventScroll: true }); addEventListener('keydown', () => bClose.classList.remove('auto-focus'), { once: true }); });
   }
 
   /* image zoom: click a picture in a project to see it large; click, Esc or × closes it */
